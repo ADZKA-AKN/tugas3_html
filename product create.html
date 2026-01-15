@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product Account</title>
+</head>
+
+<body>
+    <h1>Create product</h1>
+    <h2>detail product</h2>
+    <form action="">
+        <label for="pn">product name:</label>
+        <br><input type="text" name="pn" id="pn">
+        <br><label for="pc">product category:</label>
+        <br><select name="pc" id="pc">
+            <option value="roti">roti</option>
+            <option value="bubur">bubur</option>
+            <option value="nasi">nasi</option>
+        </select><br>
+        <p>product fresness</p>
+        <input type="radio" name="prdct" id="bn">
+        <label for="bn">Brand New</label><br>
+        <input type="radio" name="prdct" id="sh">
+        <label for="sh">Secound hank</label><br>
+        <input type="radio" name="prdct" id="rd">
+        <label for="rd">Refurbished</label>
+
+        <p>image of product</p>
+        <label for="myfile">pilih file</label>
+        <input type="file" name="file" id="myfile">
+        <br><label for="desk">Additional description</label>
+        <br><textarea name="desk" id="desk" rows="7" cols="45"></textarea>
+        <br><label for="price">product price</label>
+        <br><input type="text" name="harga" id="price" value="$100">
+        <br><button>Submit</button>
+    </form>
+</body>
+
+</html>
